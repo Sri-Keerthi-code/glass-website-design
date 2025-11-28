@@ -5,18 +5,17 @@ Designed as a stylish dashboard layout showcasing active games, progress cards, 
 
 ✨ Features
 
----> Gorgeous glassmorphism aesthetic
+✧ Gorgeous glassmorphism aesthetic
 
----> Smooth, minimal, modern UI
+✧ Smooth and minimal UI
 
----> Sidebar with profile, links, and Pro upgrade card
+✧ Sidebar with profile, links, and a Pro upgrade card
 
----> Active games section with progress indicators
+✧ Active games section with progress indicators
 
----> Fully coded using pure HTML + CSS, no frameworks
+✧ Built using pure HTML + CSS (no frameworks!)
 
----> Designed to be simple, beautiful, and beginner-friendly
-
+✧ Simple, beautiful, and beginner-friendly
 🖼️ Preview
 
 <img width="1883" height="1059" alt="glass-web-preview" src="https://github.com/user-attachments/assets/c2f50fe7-57a5-4f51-b5f0-50bf39f5db38" />
